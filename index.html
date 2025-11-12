@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Social Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="navbar">
+    <a href="index.html">MySocial</a>
+    <a href="index.html">Home</a>
+    <a href="profile.html">Profile</a>
+    <a href="messages.html">Messages</a>
+    <a href="">Friends</a>
+    
+    <input type="text" placeholder="Search..." id="nav-search">
+    <a href="">Logout</a>
+  </div>
+
+  <div id="container">
+
+    <div id="content-area">
+
+      <div id="main-feed">
+        <div class="card">
+          <h3>Create a Post</h3>
+          <textarea placeholder="What's on your mind?"></textarea>
+          <button id="post-button">Post</button>
+        </div>
+
+        <h3>Feed</h3>
+        
+        <div class="card">
+          <h4 class="post-author">Rohit Nikam</h4>
+          <p class="post-timestamp">45 minutes ago</p>
+          <p class="post-text">
+            Look at just the #nature.
+          </p>
+          <img src="newpost.jpg" alt="A laptop with code">
+          <hr>
+          <button id="like-button">Like</button>
+          <span>Comment</span>
+          <span>Share</span>
+        </div>
+      </div> <div id="sidebar">
+        <div class="card">
+          <h4>Friends</h4>
+          <ul id="friends-list">
+            <li><a href="#">Rohit Nikam</a></li>
+            <li><a href="#">ABCD</a></li>
+            <li><a href="#">EFGH</a></li>
+          </ul>
+        </div>
+      </div> </div> </div> <div id="footer">
+    <p>&copy; 2025 My Social Page</p>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
